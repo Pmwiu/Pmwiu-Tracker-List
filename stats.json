@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T19:35:03+00:00",
+  "generated_at": "2026-12-03T00:43:11+00:00",
   "sources": {
     "best": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "all_ip": {
       "ok": true,
-      "count": 65
+      "count": 61
     },
     "yggdrasil_ip": {
       "ok": true,
@@ -23,7 +23,7 @@
     }
   },
   "counts": {
-    "alive": 54,
+    "alive": 53,
     "selected": 49
   },
   "udp_probes_blocked": false,
@@ -32,249 +32,249 @@
       "url": "udp://tracker.bittor.pw:1337/announce",
       "scheme": "udp",
       "kind": "normal",
-      "median_ms": 34.0835989999988,
+      "median_ms": 11.677806999998097,
       "success_rate": 1.0,
-      "score": 0.9593628521077515,
+      "score": 0.9693887135016401,
       "rank": 1,
-      "in_best": true
-    },
-    {
-      "url": "udp://explodie.org:6969/announce",
-      "scheme": "udp",
-      "kind": "normal",
-      "median_ms": 52.62367600000317,
-      "success_rate": 1.0,
-      "score": 0.9454750193600234,
-      "rank": 2,
       "in_best": true
     },
     {
       "url": "udp://tracker.gmi.gd:6969/announce",
       "scheme": "udp",
       "kind": "normal",
-      "median_ms": 86.18852099999685,
+      "median_ms": 53.07651700000093,
       "success_rate": 1.0,
-      "score": 0.9297772838074145,
+      "score": 0.952168374775034,
+      "rank": 2,
+      "in_best": true
+    },
+    {
+      "url": "udp://explodie.org:6969/announce",
+      "scheme": "udp",
+      "kind": "normal",
+      "median_ms": 83.02416600000129,
+      "success_rate": 1.0,
+      "score": 0.9387623955952606,
       "rank": 3,
-      "in_best": true
-    },
-    {
-      "url": "udp://tracker.qu.ax:6969/announce",
-      "scheme": "udp",
-      "kind": "normal",
-      "median_ms": 105.70999600000164,
-      "success_rate": 1.0,
-      "score": 0.9280655312406147,
-      "rank": 4,
-      "in_best": true
-    },
-    {
-      "url": "udp://tracker-udp.gbitt.info:80/announce",
-      "scheme": "udp",
-      "kind": "normal",
-      "median_ms": 110.94815100000233,
-      "success_rate": 1.0,
-      "score": 0.9279604134261592,
-      "rank": 5,
-      "in_best": true
-    },
-    {
-      "url": "udp://tracker.opentrackr.org:1337/announce",
-      "scheme": "udp",
-      "kind": "normal",
-      "median_ms": 113.89321400000085,
-      "success_rate": 1.0,
-      "score": 0.9272737479197914,
-      "rank": 6,
-      "in_best": true
-    },
-    {
-      "url": "udp://open.stealth.si:80/announce",
-      "scheme": "udp",
-      "kind": "normal",
-      "median_ms": 123.00882000000257,
-      "success_rate": 1.0,
-      "score": 0.9238781094671005,
-      "rank": 7,
-      "in_best": true
-    },
-    {
-      "url": "udp://tracker.ducks.party:1984/announce",
-      "scheme": "udp",
-      "kind": "normal",
-      "median_ms": 123.33817900000099,
-      "success_rate": 1.0,
-      "score": 0.9224234411700456,
-      "rank": 8,
-      "in_best": true
-    },
-    {
-      "url": "udp://retracker01-msk-virt.corbina.net:80/announce",
-      "scheme": "udp",
-      "kind": "normal",
-      "median_ms": 147.8558949999993,
-      "success_rate": 1.0,
-      "score": 0.9163615050690432,
-      "rank": 9,
-      "in_best": true
-    },
-    {
-      "url": "udp://open.demonii.com:1337/announce",
-      "scheme": "udp",
-      "kind": "normal",
-      "median_ms": 158.73947400000077,
-      "success_rate": 1.0,
-      "score": 0.9133130361562796,
-      "rank": 10,
-      "in_best": true
-    },
-    {
-      "url": "udp://tracker.peerfect.org:6969/announce",
-      "scheme": "udp",
-      "kind": "normal",
-      "median_ms": 137.00053299999837,
-      "success_rate": 1.0,
-      "score": 0.8929270945876271,
-      "rank": 11,
-      "in_best": true
-    },
-    {
-      "url": "udp://tracker2.dler.org:80/announce",
-      "scheme": "udp",
-      "kind": "normal",
-      "median_ms": 166.6045349999976,
-      "success_rate": 1.0,
-      "score": 0.8849853574259806,
-      "rank": 12,
-      "in_best": true
-    },
-    {
-      "url": "udp://164.152.110.70:6969/announce",
-      "scheme": "udp",
-      "kind": "ip_literal",
-      "median_ms": 11.675971000002505,
-      "success_rate": 1.0,
-      "score": 0.8736425053858738,
-      "rank": 13,
-      "in_best": true
-    },
-    {
-      "url": "udp://149.106.106.25:443/announce",
-      "scheme": "udp",
-      "kind": "ip_literal",
-      "median_ms": 19.17276700000059,
-      "success_rate": 1.0,
-      "score": 0.8698118329497655,
-      "rank": 14,
-      "in_best": true
-    },
-    {
-      "url": "udp://184.174.97.26:6969/announce",
-      "scheme": "udp",
-      "kind": "ip_literal",
-      "median_ms": 26.55669500000357,
-      "success_rate": 1.0,
-      "score": 0.8648699188311486,
-      "rank": 15,
-      "in_best": true
-    },
-    {
-      "url": "udp://74.119.149.136:6969/announce",
-      "scheme": "udp",
-      "kind": "ip_literal",
-      "median_ms": 40.415735999999924,
-      "success_rate": 1.0,
-      "score": 0.8620473744384278,
-      "rank": 16,
-      "in_best": true
-    },
-    {
-      "url": "udp://23.94.174.203:1337/announce",
-      "scheme": "udp",
-      "kind": "ip_literal",
-      "median_ms": 40.53541099999336,
-      "success_rate": 1.0,
-      "score": 0.8618258642218365,
-      "rank": 17,
-      "in_best": true
-    },
-    {
-      "url": "udp://192.99.100.68:6969/announce",
-      "scheme": "udp",
-      "kind": "ip_literal",
-      "median_ms": 34.949325999996006,
-      "success_rate": 1.0,
-      "score": 0.8606911226287193,
-      "rank": 18,
-      "in_best": true
-    },
-    {
-      "url": "http://tracker.renfei.net:8080/announce",
-      "scheme": "http",
-      "kind": "normal",
-      "median_ms": 138.53555200000045,
-      "success_rate": 1.0,
-      "score": 0.8556654526752259,
-      "rank": 19,
-      "in_best": true
-    },
-    {
-      "url": "udp://51.222.82.36:6969/announce",
-      "scheme": "udp",
-      "kind": "ip_literal",
-      "median_ms": 45.4242869999959,
-      "success_rate": 1.0,
-      "score": 0.8551698580297478,
-      "rank": 20,
-      "in_best": true
-    },
-    {
-      "url": "http://216.144.239.90:6969/announce",
-      "scheme": "http",
-      "kind": "ip_literal",
-      "median_ms": 94.09734000000469,
-      "success_rate": 1.0,
-      "score": 0.8380637115371111,
-      "rank": 21,
       "in_best": true
     },
     {
       "url": "udp://tracker.nyaa.vc:6969/announce",
       "scheme": "udp",
       "kind": "normal",
-      "median_ms": 387.51057300000014,
+      "median_ms": 95.82647599999916,
       "success_rate": 1.0,
-      "score": 0.8349096473770647,
+      "score": 0.9329308913858774,
+      "rank": 4,
+      "in_best": true
+    },
+    {
+      "url": "udp://tracker.qu.ax:6969/announce",
+      "scheme": "udp",
+      "kind": "normal",
+      "median_ms": 103.75197999999841,
+      "success_rate": 1.0,
+      "score": 0.9316066279665925,
+      "rank": 5,
+      "in_best": true
+    },
+    {
+      "url": "udp://tracker-udp.gbitt.info:80/announce",
+      "scheme": "udp",
+      "kind": "normal",
+      "median_ms": 102.43779500000016,
+      "success_rate": 1.0,
+      "score": 0.9312874785707101,
+      "rank": 6,
+      "in_best": true
+    },
+    {
+      "url": "udp://tracker.opentrackr.org:1337/announce",
+      "scheme": "udp",
+      "kind": "normal",
+      "median_ms": 102.72874300000012,
+      "success_rate": 1.0,
+      "score": 0.929828383369398,
+      "rank": 7,
+      "in_best": true
+    },
+    {
+      "url": "udp://open.stealth.si:80/announce",
+      "scheme": "udp",
+      "kind": "normal",
+      "median_ms": 108.3400480000023,
+      "success_rate": 1.0,
+      "score": 0.9291625256657658,
+      "rank": 8,
+      "in_best": true
+    },
+    {
+      "url": "udp://tracker.ducks.party:1984/announce",
+      "scheme": "udp",
+      "kind": "normal",
+      "median_ms": 110.55694400000249,
+      "success_rate": 1.0,
+      "score": 0.9291417848694278,
+      "rank": 9,
+      "in_best": true
+    },
+    {
+      "url": "udp://retracker01-msk-virt.corbina.net:80/announce",
+      "scheme": "udp",
+      "kind": "normal",
+      "median_ms": 140.65476300000057,
+      "success_rate": 1.0,
+      "score": 0.9174691970586405,
+      "rank": 10,
+      "in_best": true
+    },
+    {
+      "url": "http://tracker.renfei.net:8080/announce",
+      "scheme": "http",
+      "kind": "normal",
+      "median_ms": 85.79818700000175,
+      "success_rate": 1.0,
+      "score": 0.8853569353931744,
+      "rank": 11,
+      "in_best": true
+    },
+    {
+      "url": "udp://tracker.dler.org:6969/announce",
+      "scheme": "udp",
+      "kind": "normal",
+      "median_ms": 176.38561900000127,
+      "success_rate": 1.0,
+      "score": 0.8822201335303093,
+      "rank": 12,
+      "in_best": true
+    },
+    {
+      "url": "udp://tracker.theoks.net:6969/announce",
+      "scheme": "udp",
+      "kind": "normal",
+      "median_ms": 56.26670899999908,
+      "success_rate": 1.0,
+      "score": 0.875640853806589,
+      "rank": 13,
+      "in_best": true
+    },
+    {
+      "url": "udp://164.152.110.70:6969/announce",
+      "scheme": "udp",
+      "kind": "ip_literal",
+      "median_ms": 2.634946999997112,
+      "success_rate": 1.0,
+      "score": 0.8738953357688388,
+      "rank": 14,
+      "in_best": true
+    },
+    {
+      "url": "udp://51.222.82.36:6969/announce",
+      "scheme": "udp",
+      "kind": "ip_literal",
+      "median_ms": 23.307144000000335,
+      "success_rate": 1.0,
+      "score": 0.8689126690302528,
+      "rank": 15,
+      "in_best": true
+    },
+    {
+      "url": "udp://192.99.100.68:6969/announce",
+      "scheme": "udp",
+      "kind": "ip_literal",
+      "median_ms": 22.778776999999195,
+      "success_rate": 1.0,
+      "score": 0.8688164277544116,
+      "rank": 16,
+      "in_best": true
+    },
+    {
+      "url": "udp://74.119.149.136:6969/announce",
+      "scheme": "udp",
+      "kind": "ip_literal",
+      "median_ms": 24.056905000001905,
+      "success_rate": 1.0,
+      "score": 0.8664246466337203,
+      "rank": 17,
+      "in_best": true
+    },
+    {
+      "url": "udp://23.94.174.203:1337/announce",
+      "scheme": "udp",
+      "kind": "ip_literal",
+      "median_ms": 44.93952400000012,
+      "success_rate": 1.0,
+      "score": 0.8594445645933875,
+      "rank": 18,
+      "in_best": true
+    },
+    {
+      "url": "udp://open.demonii.com:1337/announce",
+      "scheme": "udp",
+      "kind": "normal",
+      "median_ms": 172.6095430000001,
+      "success_rate": 1.0,
+      "score": 0.85754605857054,
+      "rank": 19,
+      "in_best": true
+    },
+    {
+      "url": "udp://tracker.tryhackx.org:6969/announce",
+      "scheme": "udp",
+      "kind": "normal",
+      "median_ms": 108.54429100000118,
+      "success_rate": 1.0,
+      "score": 0.8547359644050642,
+      "rank": 20,
+      "in_best": true
+    },
+    {
+      "url": "udp://tracker.torrent.eu.org:451/announce",
+      "scheme": "udp",
+      "kind": "normal",
+      "median_ms": 112.12567100000115,
+      "success_rate": 1.0,
+      "score": 0.852792137579289,
+      "rank": 21,
+      "in_best": true
+    },
+    {
+      "url": "udp://open.tracker.cl:1337/announce",
+      "scheme": "udp",
+      "kind": "normal",
+      "median_ms": 196.22962500000085,
+      "success_rate": 1.0,
+      "score": 0.842957671573759,
       "rank": 22,
+      "in_best": true
+    },
+    {
+      "url": "http://216.144.239.90:6969/announce",
+      "scheme": "http",
+      "kind": "ip_literal",
+      "median_ms": 93.75038299999972,
+      "success_rate": 1.0,
+      "score": 0.8418038553063937,
+      "rank": 23,
       "in_best": true
     },
     {
       "url": "udp://103.27.158.117:1914/announce",
       "scheme": "udp",
       "kind": "ip_literal",
-      "median_ms": 108.16535800000082,
+      "median_ms": 96.89687200000208,
       "success_rate": 1.0,
-      "score": 0.834551687561362,
-      "rank": 23,
-      "in_best": true
-    },
-    {
-      "url": "udp://178.239.19.29:80/announce",
-      "scheme": "udp",
-      "kind": "ip_literal",
-      "median_ms": 115.4532619999955,
-      "success_rate": 1.0,
-      "score": 0.8324299595294501,
+      "score": 0.837386513493582,
       "rank": 24,
       "in_best": true
     },
     {
-      "url": "udp://185.216.179.62:25/announce",
+      "url": "udp://38.180.157.12:2715/announce",
       "scheme": "udp",
       "kind": "ip_literal",
-      "median_ms": 123.13650500000506,
+      "median_ms": 107.44861300000252,
       "success_rate": 1.0,
-      "score": 0.8317685817941817,
+      "score": 0.8368121179020518,
       "rank": 25,
       "in_best": true
     },
@@ -282,310 +282,290 @@
       "url": "udp://94.23.207.177:6969/announce",
       "scheme": "udp",
       "kind": "ip_literal",
-      "median_ms": 118.87308999999391,
+      "median_ms": 103.64352599999904,
       "success_rate": 1.0,
-      "score": 0.8312866691503094,
+      "score": 0.8364802115430384,
       "rank": 26,
       "in_best": true
     },
     {
-      "url": "udp://185.87.45.163:6969/announce",
+      "url": "udp://178.239.19.29:80/announce",
       "scheme": "udp",
       "kind": "ip_literal",
-      "median_ms": 118.1617980000027,
+      "median_ms": 106.32798500000007,
       "success_rate": 1.0,
-      "score": 0.8304614404020756,
+      "score": 0.8358066065322242,
       "rank": 27,
       "in_best": true
     },
     {
-      "url": "udp://95.217.80.22:6969/announce",
+      "url": "udp://185.216.179.62:25/announce",
       "scheme": "udp",
       "kind": "ip_literal",
-      "median_ms": 136.6439119999967,
+      "median_ms": 114.40779099999787,
       "success_rate": 1.0,
-      "score": 0.8259994326283997,
+      "score": 0.8347178437681128,
       "rank": 28,
-      "in_best": true
-    },
-    {
-      "url": "udp://65.109.28.33:6969/announce",
-      "scheme": "udp",
-      "kind": "ip_literal",
-      "median_ms": 135.58820400000116,
-      "success_rate": 1.0,
-      "score": 0.8258889530383233,
-      "rank": 29,
       "in_best": true
     },
     {
       "url": "udp://107.189.2.131:1337/announce",
       "scheme": "udp",
       "kind": "ip_literal",
-      "median_ms": 122.2847250000001,
+      "median_ms": 112.67057500000277,
       "success_rate": 1.0,
-      "score": 0.8240993047270744,
-      "rank": 30,
+      "score": 0.8339447694656821,
+      "rank": 29,
       "in_best": true
     },
     {
-      "url": "udp://95.217.80.20:6969/announce",
+      "url": "udp://185.87.45.163:6969/announce",
       "scheme": "udp",
       "kind": "ip_literal",
-      "median_ms": 139.14084099999968,
+      "median_ms": 113.77812500000317,
       "success_rate": 1.0,
-      "score": 0.8235427885447275,
-      "rank": 31,
+      "score": 0.8319940394817759,
+      "rank": 30,
       "in_best": true
     },
     {
       "url": "udp://190.22.34.84:1337/announce",
       "scheme": "udp",
       "kind": "ip_literal",
-      "median_ms": 148.9013739999976,
+      "median_ms": 121.8397969999998,
       "success_rate": 1.0,
-      "score": 0.8220106258302127,
+      "score": 0.8309968507992349,
+      "rank": 31,
+      "in_best": true
+    },
+    {
+      "url": "udp://65.109.28.33:6969/announce",
+      "scheme": "udp",
+      "kind": "ip_literal",
+      "median_ms": 130.2266240000023,
+      "success_rate": 1.0,
+      "score": 0.8274355579436045,
       "rank": 32,
-      "in_best": true
-    },
-    {
-      "url": "udp://177.172.66.244:6969/announce",
-      "scheme": "udp",
-      "kind": "ip_literal",
-      "median_ms": 153.69368399999672,
-      "success_rate": 1.0,
-      "score": 0.8214064985177142,
-      "rank": 33,
-      "in_best": true
-    },
-    {
-      "url": "udp://46.188.15.49:6969/announce",
-      "scheme": "udp",
-      "kind": "ip_literal",
-      "median_ms": 152.332432999998,
-      "success_rate": 1.0,
-      "score": 0.8192364264061064,
-      "rank": 34,
-      "in_best": true
-    },
-    {
-      "url": "udp://31.59.141.120:6969/announce",
-      "scheme": "udp",
-      "kind": "ip_literal",
-      "median_ms": 154.40494199999932,
-      "success_rate": 1.0,
-      "score": 0.8191902365198629,
-      "rank": 35,
-      "in_best": true
-    },
-    {
-      "url": "udp://194.169.160.46:1212/announce",
-      "scheme": "udp",
-      "kind": "ip_literal",
-      "median_ms": 150.92448899999766,
-      "success_rate": 1.0,
-      "score": 0.8171391210718661,
-      "rank": 36,
-      "in_best": true
-    },
-    {
-      "url": "udp://212.42.38.197:6969/announce",
-      "scheme": "udp",
-      "kind": "ip_literal",
-      "median_ms": 160.36872099999755,
-      "success_rate": 1.0,
-      "score": 0.8163792194467194,
-      "rank": 37,
-      "in_best": true
-    },
-    {
-      "url": "udp://tracker.torrent.eu.org:451/announce",
-      "scheme": "udp",
-      "kind": "normal",
-      "median_ms": null,
-      "success_rate": 0.0,
-      "score": 0.8162797933587891,
-      "rank": 38,
-      "in_best": false
-    },
-    {
-      "url": "udp://85.159.231.214:1212/announce",
-      "scheme": "udp",
-      "kind": "ip_literal",
-      "median_ms": 154.66099000000355,
-      "success_rate": 1.0,
-      "score": 0.8158165210732563,
-      "rank": 39,
-      "in_best": true
-    },
-    {
-      "url": "udp://47.76.201.250:6969/announce",
-      "scheme": "udp",
-      "kind": "ip_literal",
-      "median_ms": 173.76596000000433,
-      "success_rate": 1.0,
-      "score": 0.8146838942616819,
-      "rank": 40,
-      "in_best": true
-    },
-    {
-      "url": "udp://23.81.36.29:6969/announce",
-      "scheme": "udp",
-      "kind": "ip_literal",
-      "median_ms": 106.81317099999887,
-      "success_rate": 1.0,
-      "score": 0.8114153921258324,
-      "rank": 41,
-      "in_best": true
-    },
-    {
-      "url": "udp://217.60.21.180:6969/announce",
-      "scheme": "udp",
-      "kind": "ip_literal",
-      "median_ms": 110.51002500000351,
-      "success_rate": 1.0,
-      "score": 0.8095738978671178,
-      "rank": 42,
-      "in_best": true
-    },
-    {
-      "url": "udp://89.234.156.205:451/announce",
-      "scheme": "udp",
-      "kind": "ip_literal",
-      "median_ms": 124.20295999999809,
-      "success_rate": 1.0,
-      "score": 0.8069013312676719,
-      "rank": 43,
-      "in_best": true
-    },
-    {
-      "url": "udp://38.180.157.12:2715/announce",
-      "scheme": "udp",
-      "kind": "ip_literal",
-      "median_ms": 116.06245600000165,
-      "success_rate": 1.0,
-      "score": 0.8054068546429421,
-      "rank": 44,
-      "in_best": true
-    },
-    {
-      "url": "udp://31.56.179.159:6969/announce",
-      "scheme": "udp",
-      "kind": "ip_literal",
-      "median_ms": 131.99180300000535,
-      "success_rate": 1.0,
-      "score": 0.8033412998786401,
-      "rank": 45,
       "in_best": true
     },
     {
       "url": "udp://45.38.170.167:6969/announce",
       "scheme": "udp",
       "kind": "ip_literal",
-      "median_ms": 136.84261999999592,
+      "median_ms": 128.47805599999873,
       "success_rate": 1.0,
-      "score": 0.7995372848978666,
-      "rank": 46,
+      "score": 0.8272953141454282,
+      "rank": 33,
       "in_best": true
     },
     {
-      "url": "http://185.126.65.92:6969/announce",
-      "scheme": "http",
+      "url": "udp://95.217.80.22:6969/announce",
+      "scheme": "udp",
       "kind": "ip_literal",
-      "median_ms": 223.5897059999985,
+      "median_ms": 129.7223089999946,
       "success_rate": 1.0,
-      "score": 0.7987007303949288,
-      "rank": 47,
+      "score": 0.827228025566354,
+      "rank": 34,
+      "in_best": true
+    },
+    {
+      "url": "udp://31.56.179.159:6969/announce",
+      "scheme": "udp",
+      "kind": "ip_literal",
+      "median_ms": 132.20402200000336,
+      "success_rate": 1.0,
+      "score": 0.8271964933504136,
+      "rank": 35,
+      "in_best": true
+    },
+    {
+      "url": "udp://95.217.80.20:6969/announce",
+      "scheme": "udp",
+      "kind": "ip_literal",
+      "median_ms": 132.10397900000004,
+      "success_rate": 1.0,
+      "score": 0.8271067251722546,
+      "rank": 36,
+      "in_best": true
+    },
+    {
+      "url": "udp://177.172.66.244:6969/announce",
+      "scheme": "udp",
+      "kind": "ip_literal",
+      "median_ms": 127.88967899999903,
+      "success_rate": 1.0,
+      "score": 0.8265791345681563,
+      "rank": 37,
+      "in_best": true
+    },
+    {
+      "url": "udp://46.188.15.49:6969/announce",
+      "scheme": "udp",
+      "kind": "ip_literal",
+      "median_ms": 141.45486000000318,
+      "success_rate": 1.0,
+      "score": 0.8247196585434563,
+      "rank": 38,
+      "in_best": true
+    },
+    {
+      "url": "udp://194.169.160.46:1212/announce",
+      "scheme": "udp",
+      "kind": "ip_literal",
+      "median_ms": 142.8394209999979,
+      "success_rate": 1.0,
+      "score": 0.8237544815262696,
+      "rank": 39,
+      "in_best": true
+    },
+    {
+      "url": "udp://85.159.231.214:1212/announce",
+      "scheme": "udp",
+      "kind": "ip_literal",
+      "median_ms": 140.48548499999924,
+      "success_rate": 1.0,
+      "score": 0.8235281771262472,
+      "rank": 40,
+      "in_best": true
+    },
+    {
+      "url": "udp://31.59.141.120:6969/announce",
+      "scheme": "udp",
+      "kind": "ip_literal",
+      "median_ms": 137.31559100000368,
+      "success_rate": 1.0,
+      "score": 0.8232364134656432,
+      "rank": 41,
+      "in_best": true
+    },
+    {
+      "url": "udp://212.42.38.197:6969/announce",
+      "scheme": "udp",
+      "kind": "ip_literal",
+      "median_ms": 151.56742300000303,
+      "success_rate": 1.0,
+      "score": 0.8205901951727456,
+      "rank": 42,
       "in_best": true
     },
     {
       "url": "udp://221.153.216.56:8081/announce",
       "scheme": "udp",
       "kind": "ip_literal",
-      "median_ms": 157.2287349999968,
+      "median_ms": 171.18079899999827,
       "success_rate": 1.0,
-      "score": 0.7952164646942649,
-      "rank": 48,
+      "score": 0.8148452016362255,
+      "rank": 43,
       "in_best": true
     },
     {
       "url": "http://140.235.237.23:6969/announce",
       "scheme": "http",
       "kind": "ip_literal",
-      "median_ms": 204.68914799999993,
+      "median_ms": 131.74091799999843,
       "success_rate": 1.0,
-      "score": 0.7936275966164043,
-      "rank": 49,
+      "score": 0.8140462960250237,
+      "rank": 44,
+      "in_best": true
+    },
+    {
+      "url": "udp://217.60.21.96:6969/announce",
+      "scheme": "udp",
+      "kind": "ip_literal",
+      "median_ms": 103.8144269999961,
+      "success_rate": 1.0,
+      "score": 0.8133547538755291,
+      "rank": 45,
+      "in_best": true
+    },
+    {
+      "url": "udp://178.162.242.56:6969/announce",
+      "scheme": "udp",
+      "kind": "ip_literal",
+      "median_ms": 107.57807800000307,
+      "success_rate": 1.0,
+      "score": 0.811682505073156,
+      "rank": 46,
+      "in_best": true
+    },
+    {
+      "url": "udp://47.76.201.250:6969/announce",
+      "scheme": "udp",
+      "kind": "ip_literal",
+      "median_ms": 184.12921099999835,
+      "success_rate": 1.0,
+      "score": 0.8114165134151883,
+      "rank": 47,
       "in_best": true
     },
     {
       "url": "udp://160.30.240.158:1337/announce",
       "scheme": "udp",
       "kind": "ip_literal",
-      "median_ms": 199.1169690000021,
+      "median_ms": 187.8204679999982,
       "success_rate": 1.0,
-      "score": 0.7835169702938442,
-      "rank": 50,
+      "score": 0.8079073583822426,
+      "rank": 48,
       "in_best": true
+    },
+    {
+      "url": "udp://65.109.28.17:6969/announce",
+      "scheme": "udp",
+      "kind": "ip_literal",
+      "median_ms": 131.03036800000467,
+      "success_rate": 1.0,
+      "score": 0.8036094698388002,
+      "rank": 49,
+      "in_best": true
+    },
+    {
+      "url": "http://185.126.65.92:6969/announce",
+      "scheme": "http",
+      "kind": "ip_literal",
+      "median_ms": 215.54975400000131,
+      "success_rate": 1.0,
+      "score": 0.7999475387374635,
+      "rank": 50,
+      "in_best": false
     },
     {
       "url": "udp://60.172.236.18:6969/announce",
       "scheme": "udp",
       "kind": "ip_literal",
-      "median_ms": 235.76048199999633,
+      "median_ms": 235.26840200000265,
       "success_rate": 1.0,
-      "score": 0.7653847762920569,
+      "score": 0.7696846591455716,
       "rank": 51,
-      "in_best": false
-    },
-    {
-      "url": "udp://open.tracker.cl:1337/announce",
-      "scheme": "udp",
-      "kind": "normal",
-      "median_ms": 262.1952990000018,
-      "success_rate": 0.6666666666666666,
-      "score": 0.7491724749257525,
-      "rank": 52,
       "in_best": false
     },
     {
       "url": "udp://123.245.62.58:6969/announce",
       "scheme": "udp",
       "kind": "ip_literal",
-      "median_ms": 268.5852619999949,
-      "success_rate": 1.0,
-      "score": 0.7466110688033735,
-      "rank": 53,
-      "in_best": false
-    },
-    {
-      "url": "udp://exodus.desync.com:6969/announce",
-      "scheme": "udp",
-      "kind": "normal",
       "median_ms": null,
       "success_rate": 0.0,
-      "score": 0.711549493409148,
-      "rank": 54,
-      "in_best": false
-    },
-    {
-      "url": "udp://178.162.242.56:6969/announce",
-      "scheme": "udp",
-      "kind": "ip_literal",
-      "median_ms": 246.72738099999592,
-      "success_rate": 0.6666666666666666,
-      "score": 0.649801443698514,
-      "rank": 55,
+      "score": 0.6719499619230361,
+      "rank": 52,
       "in_best": false
     },
     {
       "url": "udp://143.20.154.229:42069/announce",
       "scheme": "udp",
       "kind": "ip_literal",
-      "median_ms": 3394.432510999998,
+      "median_ms": 594.1269419999956,
       "success_rate": 1.0,
-      "score": 0.5457785945614289,
-      "rank": 56,
+      "score": 0.6486290873457544,
+      "rank": 53,
+      "in_best": false
+    },
+    {
+      "url": "udp://52.58.128.163:6969/announce",
+      "scheme": "udp",
+      "kind": "ip_literal",
+      "median_ms": 130.42657999999818,
+      "success_rate": 0.3333333333333333,
+      "score": 0.6156758210250158,
+      "rank": 54,
       "in_best": false
     }
   ]
