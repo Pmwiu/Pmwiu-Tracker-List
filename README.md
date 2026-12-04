@@ -1,7 +1,7 @@
 # Pmwiu Tracker List
 
 <!-- META:START -->
-![Last Update](https://img.shields.io/badge/更新-2026--12--03-blue) ![Trackers](https://img.shields.io/badge/Top_49-49-brightgreen)
+![Last Update](https://img.shields.io/badge/更新-2026--12--04-blue) ![Trackers](https://img.shields.io/badge/Top_49-49-brightgreen)
 <!-- META:END -->
 
 > 每 24 小时自动更新的 **Top 49** 公共 BitTorrent Tracker 列表 · 真实 announce 测速 · 速度快在前，速度慢在后 · 自动去重 / 去失效 / 去黑名单
@@ -37,55 +37,55 @@ https://cdn.statically.io/gh/Pmwiu/Pmwiu-Tracker-List/main/trackers_best.txt
 <!-- LEADERBOARD:START -->
 | 序号 | Tracker | 协议 | 中位延迟 (ms) | 成功率 | 综合分 |
 | ---: | --- | --- | ---: | ---: | ---: |
-| 1 | udp://tracker.bittor.pw:1337/announce | UDP | 11.7 | 100% | 0.969 |
-| 2 | udp://tracker.gmi.gd:6969/announce | UDP | 53.1 | 100% | 0.952 |
-| 3 | udp://explodie.org:6969/announce | UDP | 83.0 | 100% | 0.939 |
-| 4 | udp://tracker.nyaa.vc:6969/announce | UDP | 95.8 | 100% | 0.933 |
-| 5 | udp://tracker.qu.ax:6969/announce | UDP | 103.8 | 100% | 0.932 |
-| 6 | udp://tracker-udp.gbitt.info:80/announce | UDP | 102.4 | 100% | 0.931 |
-| 7 | udp://tracker.opentrackr.org:1337/announce | UDP | 102.7 | 100% | 0.930 |
-| 8 | udp://open.stealth.si:80/announce | UDP | 108.3 | 100% | 0.929 |
-| 9 | udp://tracker.ducks.party:1984/announce | UDP | 110.6 | 100% | 0.929 |
-| 10 | udp://retracker01-msk-virt.corbina.net:80/announce | UDP | 140.7 | 100% | 0.917 |
-| 11 | http://tracker.renfei.net:8080/announce | HTTP | 85.8 | 100% | 0.885 |
-| 12 | udp://tracker.dler.org:6969/announce | UDP | 176.4 | 100% | 0.882 |
-| 13 | udp://tracker.theoks.net:6969/announce | UDP | 56.3 | 100% | 0.876 |
-| 14 | udp://164.152.110.70:6969/announce | UDP | 2.6 | 100% | 0.874 |
-| 15 | udp://51.222.82.36:6969/announce | UDP | 23.3 | 100% | 0.869 |
-| 16 | udp://192.99.100.68:6969/announce | UDP | 22.8 | 100% | 0.869 |
-| 17 | udp://74.119.149.136:6969/announce | UDP | 24.1 | 100% | 0.866 |
-| 18 | udp://23.94.174.203:1337/announce | UDP | 44.9 | 100% | 0.859 |
-| 19 | udp://open.demonii.com:1337/announce | UDP | 172.6 | 100% | 0.858 |
-| 20 | udp://tracker.tryhackx.org:6969/announce | UDP | 108.5 | 100% | 0.855 |
-| 21 | udp://tracker.torrent.eu.org:451/announce | UDP | 112.1 | 100% | 0.853 |
-| 22 | udp://open.tracker.cl:1337/announce | UDP | 196.2 | 100% | 0.843 |
-| 23 | http://216.144.239.90:6969/announce | HTTP | 93.8 | 100% | 0.842 |
-| 24 | udp://103.27.158.117:1914/announce | UDP | 96.9 | 100% | 0.837 |
-| 25 | udp://38.180.157.12:2715/announce | UDP | 107.4 | 100% | 0.837 |
-| 26 | udp://94.23.207.177:6969/announce | UDP | 103.6 | 100% | 0.836 |
-| 27 | udp://178.239.19.29:80/announce | UDP | 106.3 | 100% | 0.836 |
-| 28 | udp://185.216.179.62:25/announce | UDP | 114.4 | 100% | 0.835 |
-| 29 | udp://107.189.2.131:1337/announce | UDP | 112.7 | 100% | 0.834 |
-| 30 | udp://185.87.45.163:6969/announce | UDP | 113.8 | 100% | 0.832 |
-| 31 | udp://190.22.34.84:1337/announce | UDP | 121.8 | 100% | 0.831 |
-| 32 | udp://65.109.28.33:6969/announce | UDP | 130.2 | 100% | 0.827 |
-| 33 | udp://45.38.170.167:6969/announce | UDP | 128.5 | 100% | 0.827 |
-| 34 | udp://95.217.80.22:6969/announce | UDP | 129.7 | 100% | 0.827 |
-| 35 | udp://31.56.179.159:6969/announce | UDP | 132.2 | 100% | 0.827 |
-| 36 | udp://95.217.80.20:6969/announce | UDP | 132.1 | 100% | 0.827 |
-| 37 | udp://177.172.66.244:6969/announce | UDP | 127.9 | 100% | 0.827 |
-| 38 | udp://46.188.15.49:6969/announce | UDP | 141.5 | 100% | 0.825 |
-| 39 | udp://194.169.160.46:1212/announce | UDP | 142.8 | 100% | 0.824 |
-| 40 | udp://85.159.231.214:1212/announce | UDP | 140.5 | 100% | 0.824 |
-| 41 | udp://31.59.141.120:6969/announce | UDP | 137.3 | 100% | 0.823 |
-| 42 | udp://212.42.38.197:6969/announce | UDP | 151.6 | 100% | 0.821 |
-| 43 | udp://221.153.216.56:8081/announce | UDP | 171.2 | 100% | 0.815 |
-| 44 | http://140.235.237.23:6969/announce | HTTP | 131.7 | 100% | 0.814 |
-| 45 | udp://217.60.21.96:6969/announce | UDP | 103.8 | 100% | 0.813 |
-| 46 | udp://178.162.242.56:6969/announce | UDP | 107.6 | 100% | 0.812 |
-| 47 | udp://47.76.201.250:6969/announce | UDP | 184.1 | 100% | 0.811 |
-| 48 | udp://160.30.240.158:1337/announce | UDP | 187.8 | 100% | 0.808 |
-| 49 | udp://65.109.28.17:6969/announce | UDP | 131.0 | 100% | 0.804 |
+| 1 | udp://tracker.bittor.pw:1337/announce | UDP | 30.0 | 100% | 0.962 |
+| 2 | udp://tracker.theoks.net:6969/announce | UDP | 63.6 | 100% | 0.948 |
+| 3 | udp://tracker-udp.gbitt.info:80/announce | UDP | 89.9 | 100% | 0.937 |
+| 4 | udp://tracker.ducks.party:1984/announce | UDP | 90.9 | 100% | 0.937 |
+| 5 | udp://tracker.qu.ax:6969/announce | UDP | 87.5 | 100% | 0.937 |
+| 6 | udp://tracker.opentrackr.org:1337/announce | UDP | 90.4 | 100% | 0.937 |
+| 7 | udp://open.stealth.si:80/announce | UDP | 96.2 | 100% | 0.935 |
+| 8 | udp://tracker.tryhackx.org:6969/announce | UDP | 91.4 | 100% | 0.934 |
+| 9 | udp://explodie.org:6969/announce | UDP | 99.8 | 100% | 0.934 |
+| 10 | udp://retracker01-msk-virt.corbina.net:80/announce | UDP | 134.0 | 100% | 0.919 |
+| 11 | udp://tracker.t-rb.org:6969/announce | UDP | 85.2 | 100% | 0.912 |
+| 12 | udp://open.demonii.com:1337/announce | UDP | 173.1 | 100% | 0.903 |
+| 13 | udp://tracker.dler.org:6969/announce | UDP | 196.0 | 100% | 0.900 |
+| 14 | udp://tracker.torrent.eu.org:451/announce | UDP | 96.8 | 100% | 0.883 |
+| 15 | udp://open.tracker.cl:1337/announce | UDP | 181.7 | 100% | 0.877 |
+| 16 | udp://74.119.149.136:6969/announce | UDP | 5.0 | 100% | 0.877 |
+| 17 | udp://192.99.100.68:6969/announce | UDP | 18.3 | 100% | 0.871 |
+| 18 | udp://51.222.82.36:6969/announce | UDP | 19.1 | 100% | 0.871 |
+| 19 | udp://exodus.desync.com:6969/announce | UDP | 72.8 | 100% | 0.868 |
+| 20 | http://140.235.237.23:6969/announce | HTTP | 53.3 | 100% | 0.856 |
+| 21 | udp://23.94.174.203:1337/announce | UDP | 60.8 | 100% | 0.854 |
+| 22 | udp://184.174.97.26:6969/announce | UDP | 6.1 | 100% | 0.852 |
+| 23 | udp://94.23.207.177:6969/announce | UDP | 88.5 | 100% | 0.842 |
+| 24 | udp://185.216.179.62:25/announce | UDP | 92.2 | 100% | 0.842 |
+| 25 | udp://185.87.45.163:6969/announce | UDP | 93.5 | 100% | 0.842 |
+| 26 | udp://178.239.19.29:80/announce | UDP | 89.6 | 100% | 0.842 |
+| 27 | udp://103.27.158.117:1914/announce | UDP | 94.8 | 100% | 0.841 |
+| 28 | udp://107.189.2.131:1337/announce | UDP | 102.6 | 100% | 0.839 |
+| 29 | udp://38.180.157.12:2715/announce | UDP | 94.9 | 100% | 0.838 |
+| 30 | udp://190.22.34.84:1337/announce | UDP | 112.0 | 100% | 0.834 |
+| 31 | udp://149.106.106.25:443/announce | UDP | 49.9 | 100% | 0.834 |
+| 32 | udp://65.109.28.17:6969/announce | UDP | 116.6 | 100% | 0.834 |
+| 33 | udp://45.38.170.167:6969/announce | UDP | 117.6 | 100% | 0.833 |
+| 34 | udp://95.217.80.22:6969/announce | UDP | 116.9 | 100% | 0.833 |
+| 35 | udp://65.109.28.33:6969/announce | UDP | 116.4 | 100% | 0.832 |
+| 36 | udp://95.217.80.20:6969/announce | UDP | 118.0 | 100% | 0.832 |
+| 37 | udp://31.56.179.159:6969/announce | UDP | 116.6 | 100% | 0.832 |
+| 38 | udp://46.188.15.49:6969/announce | UDP | 124.9 | 100% | 0.831 |
+| 39 | udp://209.141.59.25:6969/announce | UDP | 61.3 | 100% | 0.830 |
+| 40 | udp://212.42.38.197:6969/announce | UDP | 127.5 | 100% | 0.830 |
+| 41 | udp://85.159.231.214:1212/announce | UDP | 121.8 | 100% | 0.830 |
+| 42 | udp://194.169.160.46:1212/announce | UDP | 127.5 | 100% | 0.828 |
+| 43 | udp://31.59.141.120:6969/announce | UDP | 124.7 | 100% | 0.827 |
+| 44 | udp://89.234.156.205:451/announce | UDP | 90.4 | 100% | 0.819 |
+| 45 | udp://143.20.154.228:42069/announce | UDP | 94.0 | 100% | 0.818 |
+| 46 | udp://143.20.154.229:42069/announce | UDP | 99.1 | 100% | 0.813 |
+| 47 | udp://45.137.199.107:6969/announce | UDP | 99.9 | 100% | 0.811 |
+| 48 | udp://160.30.240.158:1337/announce | UDP | 200.8 | 100% | 0.806 |
+| 49 | udp://47.76.201.250:6969/announce | UDP | 204.1 | 100% | 0.805 |
 <!-- LEADERBOARD:END -->
 
 ---
